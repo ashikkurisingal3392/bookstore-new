@@ -288,8 +288,8 @@ exports.makePayment = async (req, res) => {
         ];
         const session = await Stripe.checkout.sessions.create({
             payment_method_types: ["card"],
-            success_url: "https://bookstore-frontend-14tu-eta.vercel.app//payment-success",
-            cancel_url: "https://bookstore-frontend-14tu-eta.vercel.app//payment-error",
+            success_url: "https://bookstore-frontend-14tu-eta.vercel.app/payment-success",
+            cancel_url: "https://bookstore-frontend-14tu-eta.vercel.app/payment-error",
             line_items,
             mode: "payment",
         });
